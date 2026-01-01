@@ -1,0 +1,7 @@
+{
+  "name": "Cold Scoop & GMaestro Lounge",
+  "description": "A premium, high-end website for Cold Scoop Gelato and GMaestro Lounge, featuring luxury desserts and a sophisticated lounge atmosphere.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
